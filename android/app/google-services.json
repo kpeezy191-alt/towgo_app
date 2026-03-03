@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "689495917581",
+    "project_id": "towgo-f58d4",
+    "storage_bucket": "towgo-f58d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689495917581:android:e89a298f8d689f8e808144",
+        "android_client_info": {
+          "package_name": "com.example.towgo_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8CBzbTfWY5Gmn0NW6nx_Q9vOOdnFlbm4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
